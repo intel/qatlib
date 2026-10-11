@@ -7,4 +7,5 @@ Name: libusdm
 Description: User space library for memory management
 Version: @VERSION@
 Libs: -L${libdir} -l@LIBUSDMNAME@
+Libs.private:  @PTHREAD_CFLAGS@ @PTHREAD_LIBS@
 Cflags: -I${includedir}
